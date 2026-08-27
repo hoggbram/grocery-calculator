@@ -1,0 +1,107 @@
+﻿﻿body {
+    background-color: thistle;
+}
+
+.page-layout {
+    position: relative;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.main-content {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+#goose-image {
+    position: absolute;
+    top: 100px;
+    right: 200px;
+    width: 350px;
+    height: auto;
+    border-radius: 10px;
+}
+
+#goose-image-2 {
+    position: absolute;
+    top: 100px;
+    left: 200px;
+    width: 350px;
+    height: auto;
+    border-radius: 10px;
+    transform: scaleX(-1);
+}
+
+#king-laugh {
+    position: absolute;
+    top: 300px;
+    right: 250px;
+    width: 350px;
+    height: auto;
+    border-radius: 10px;
+}
+
+#page-title {
+    text-align: center;
+    margin-top: 50px;
+}
+
+#total-header {
+    text-align: center;
+    margin-top: 30px;
+}
+
+#box-container {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid whitesmoke;
+    box-sizing: border-box;
+    background-color: antiquewhite;
+}
+
+#add-box-btn {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: 1px solid whitesmoke;
+    background-color: rgb(50, 205, 50, .7);
+    cursor: pointer;
+}
+
+    #add-box-btn:hover {
+        background-color: rgb(50, 205, 50);
+    }
+
+.item-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 20px;
+    margin: 10px auto;
+    max-width: 600px;
+    border-radius: 8px;
+    border: 1px solid whitesmoke;
+    box-sizing: border-box;
+    background-color: lightsteelblue;
+}
+
+    .item-box input {
+        padding: 8px;
+        border-radius: 6px;
+        border: 1px solid whitesmoke;
+    }
+
+    .item-box button {
+        padding: 8px 16px;
+        border-radius: 6px;
+        border: 1px solid whitesmoke;
+        cursor: pointer;
+        background-color: rgb(220, 20, 60, .7);
+    }
+
+        .item-box button:hover {
+            background-color: rgb(220, 20, 60);
+        }
